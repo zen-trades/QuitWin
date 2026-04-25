@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Read(//c/Users/devin/AppData/Local/Temp/claude/C--Users-devin-QuitWin/cbfde765-e428-4d0a-ab34-431296e8d7d7/tasks/**)",
+      "Bash(start *)"
+    ]
+  }
+}
